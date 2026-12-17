@@ -1,16 +1,31 @@
 (() => {
-  const subject = "Catering – zapytanie";
-  const body = [
-    "Imię i nazwisko:",
-    "Telefon kontaktowy:",
-    "Data i godzina:",
-    "Liczba osób:",
-    "Okazja:",
-    "Adres dostawy (albo: odbiór osobisty):",
-    "Forma (boxy / tace / taco bar / śniadanie):",
-    "Diety i alergie:",
-    "Krótki opis:",
-  ].join("\n");
+  const english = document.documentElement.lang === "en";
+  const subject = english ? "Catering – enquiry" : "Catering – zapytanie";
+  const body = (
+    english
+      ? [
+          "Full name:",
+          "Phone number:",
+          "Date and time:",
+          "Number of people:",
+          "Occasion:",
+          "Delivery address (or: pickup):",
+          "Format (boxes / platters / taco bar / breakfast):",
+          "Diets and allergies:",
+          "Short description:",
+        ]
+      : [
+          "Imię i nazwisko:",
+          "Telefon kontaktowy:",
+          "Data i godzina:",
+          "Liczba osób:",
+          "Okazja:",
+          "Adres dostawy (albo: odbiór osobisty):",
+          "Forma (boxy / tace / taco bar / śniadanie):",
+          "Diety i alergie:",
+          "Krótki opis:",
+        ]
+  ).join("\n");
 
   const href =
     "mailto:losgorditos.pl@gmail.com?subject=" +

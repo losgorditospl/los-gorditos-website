@@ -31,5 +31,6 @@
 # Old English section (forced lines must come first)
 /en                           /en.html                 301!
 /breakfast/en                 /breakfast/en.html       301!
+/catering/en                  /catering/en.html        301!
 /en/                          /en.html                 301
 /en/*                         /en.html                 301
