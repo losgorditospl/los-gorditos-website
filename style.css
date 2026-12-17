@@ -2086,7 +2086,8 @@ textarea { resize: vertical; }
   .offer,
   .delivery,
   .catering,
-  .contact {
+  .contact,
+  .faq {
     padding-top: 32px;
   }
 }
@@ -2398,7 +2399,8 @@ textarea { resize: vertical; }
   .offer,
   .delivery,
   .catering,
-  .contact {
+  .contact,
+  .faq {
     padding-top: 32px;
   }
 }
@@ -2439,4 +2441,124 @@ textarea { resize: vertical; }
   line-height: 1;
   letter-spacing: 0;
   text-transform: uppercase;
+}
+.offer-grid.offer-grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.offer-grid.offer-grid-2 .offer-img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+@media (max-width: 700px) {
+  .offer-grid.offer-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.catering-info {
+  max-width: 760px;
+}
+
+.catering-info h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  letter-spacing: 0.02em;
+  color: var(--white);
+  line-height: 1.05;
+  margin: 56px 0 16px;
+}
+
+.catering-info h2:first-child {
+  margin-top: 0;
+}
+
+.catering-info p,
+.catering-info li {
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.65;
+}
+
+.catering-info p + p,
+.catering-info ol + p,
+.catering-info ul + p {
+  margin-top: 16px;
+}
+
+.catering-info ul,
+.catering-info ol {
+  margin-top: 16px;
+  padding-left: 1.25rem;
+}
+
+.catering-info ul {
+  list-style: disc;
+}
+
+.catering-info li + li {
+  margin-top: 8px;
+}
+
+.catering-info a {
+  color: var(--orange);
+  font-weight: 700;
+}
+
+.catering-info a:hover {
+  color: var(--white);
+}
+
+.faq {
+  background: var(--light-bg);
+  padding: 100px 0 40px;
+}
+
+.faq-list {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-item {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 28px 28px 24px;
+  border: 1px solid rgba(255, 140, 0, 0.45);
+  box-shadow: 0 8px 24px rgba(255, 140, 0, 0.08);
+}
+
+.faq-item h3 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--black);
+  margin-bottom: 8px;
+}
+
+.faq-item p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.65;
+}
+
+.faq-cta {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.hero.hero-solo {
+  min-height: 0;
+}
+
+.hero-content.hero-content-solo {
+  grid-template-columns: 1fr;
+  max-width: 760px;
+}
+
+.hero-content.hero-content-solo .hero-desc {
+  max-width: none;
 }
