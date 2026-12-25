@@ -35,5 +35,12 @@
 
   document.querySelectorAll("[data-catering-enquiry]").forEach((link) => {
     link.href = href;
+    link.addEventListener("click", () => {
+      if (typeof window.gtag !== "function") return;
+      // GA4 event names allow letters, numbers, and underscores only.
+      window.gtag("event", "catering_enquiry", {
+        transport_type: "beacon",
+      });
+    });
   });
 })();
