@@ -3,7 +3,7 @@
 
 # Old Wix pages
 /home                         /                        301
-/nasza-oferta                 /menu/                   301
+/nasza-oferta                 /#menu                   301
 /nasza-restauracja            /#about                  301
 /kontakt                      /#contact                301
 /us%C5%82uga-dostawy          /#delivery               301

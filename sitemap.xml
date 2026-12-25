@@ -18,12 +18,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://losgorditos.pl/"/>
   </url>
 
-  <!-- Los Gorditos: menu (PL only until the HTML menu pages of Phase 3 exist) -->
-  <url>
-    <loc>https://losgorditos.pl/menu/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-
   <!-- Los Gorditos Breakfast -->
   <url>
     <loc>https://losgorditos.pl/breakfast/</loc>
@@ -38,10 +32,6 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://losgorditos.pl/breakfast/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://losgorditos.pl/breakfast/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://losgorditos.pl/breakfast/"/>
-  </url>
-  <url>
-    <loc>https://losgorditos.pl/breakfast/menu/</loc>
-    <lastmod>2026-11-26</lastmod>
   </url>
 
   <!-- Los Gorditos: catering -->
