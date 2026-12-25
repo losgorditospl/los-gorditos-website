@@ -10,7 +10,7 @@
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "name": "Los Gorditos Breakfast",
-  "url": "https://losgorditos.pl/breakfast",
+  "url": "https://losgorditos.pl/breakfast/",
   "logo": "https://losgorditos.pl/images/logo-losgorditos.svg",
   "image": "https://losgorditos.pl/images/logo-above-door.webp",
   "description": "Śniadania Tex-Mex i meksykańskie w sercu krakowskiego Kazimierza. Najlepsze burrito, tacos, quesadillas, piwo i kawa.",
@@ -69,9 +69,6 @@
   <meta name="geo.placename" content="Kraków" />
   <meta name="geo.position" content="50.0488204;19.9448152" />
   <meta name="ICBM" content="50.0488204, 19.9448152" />
-
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Los Gorditos Breakfast – Śniadania Tex-Mex i meksykańskie w&nbsp;sercu Kazimierza</title>
   <link rel="preload" href="../fonts/BebasNeue-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="../fonts/Barlow-Regular.ttf" as="font" type="font/ttf" crossorigin>
@@ -83,6 +80,7 @@
   <link rel="stylesheet" href="../css/cookie-consent.css" />
 
     <!-- Favicon -->
+    <link rel="icon" href="images/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
     <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png" />
@@ -131,6 +129,8 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#">Strona główna</a></li>
         <li><a href="#about">Co na śniadanie?</a></li>
+        <li><a href="#delivery">Usługa dostawy</a></li>
+        <li><a href="/catering/">Catering</a></li>
         <li><a href="#contact">Kontakt</a></li>
         <!-- <li><a href="#offer">Nasza oferta</a></li> -->
         <!-- <li><a href="#delivery">Usługa dostawy</a></li> -->
@@ -146,7 +146,7 @@
   <section class="hero" id="home">
     <div class="hero-content">
       <div class="hero-text">
-        <h1 class="hero-title">Smaki południa,<br> <b>przed południem</b></h1>
+        <h1 class="hero-title">Smaki południa<br> <b>przed południem</b></h1>
         <p class="hero-desc"> Nie wyobrażasz sobie poranka bez czegoś porządnego na talerzu? <b>Śniadania w stylu Tex-Mex i meksykańskim</b> czekają na placu Wolnica w Krakowie. Znane z Los Gorditos <b>burrito, bowle, tacosy i quesadille</b> teraz w nowej, śniadaniowej odsłonie ze świeżymi warzywami i jajkami. Spróbuj także wyjątkowej oferty napojów tylko w Los Gorditos Breakfast: <b>espresso horchata, mimosa i bellini</b> to idealne dopełnenie śniadania.</p>
         <div class="hero-btns">
           <!-- <a href="#contact" class="btn btn-primary">Gdzie?</a> -->
@@ -411,6 +411,44 @@
       </div>
   </section>
 
+  <!-- DELIVERY -->
+  <section class="delivery" id="delivery">
+    <div class="container delivery-grid">
+      <div class="delivery-text">
+        <h2>Usługa Dostawy</h2>
+        <p>Masz ochotę na pyszne śniadanie, ale nie możesz wybrać się do nas? Nie martw się! Teraz możesz zamówić swoje ulubione dania online i&nbsp;delektować się nimi w&nbsp;zaciszu swojego domu lub biura. Przekonaj się, jakie świeże, pełne smaku posiłki dostarczane są prosto pod Twoje drzwi.</p>
+      </div>
+      <div class="delivery-info">
+        <a class="info-card" href="https://www.ubereats.com/pl/store/los-gorditos-breakfast/u-1uzb_NVr2GKrryP3eDtg?srsltid=AY6E963f2ecvrkjMSyUTTXD4VEzduQM5yyTstryRGYg6kPTwLPylq4h2" target="_blank" rel="noopener noreferrer">
+          <img src="../images/delivery-uber.webp" alt="Uber Eats" width="600" height="600" loading="lazy" decoding="async" />
+          <h4>Uber Eats</h4>
+        </a>
+        <a class="info-card" href="https://food.bolt.eu/en/211-krakow/p/502924-los-gorditos-breakfast/" target="_blank" rel="noopener noreferrer">
+          <img src="../images/delivery-bolt.webp" alt="Bolt Food" width="600" height="600" loading="lazy" decoding="async" />
+          <h4>Bolt Food</h4>
+        </a>
+        <a class="info-card" href="https://glovoapp.com/pl/pl/krakow/stores/los-gorditos-breakfast-kra" target="_blank" rel="noopener noreferrer">
+          <img src="../images/delivery-glovo.webp" alt="Glovo" width="600" height="600" loading="lazy" decoding="async" />
+          <h4>Glovo</h4>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATERING -->
+  <section class="catering" id="catering">
+    <div class="container">
+      <div class="section-header light">
+        <h2>Catering śniadaniowy</h2>
+        <p>Breakfast burrito, breakfast tacos i&nbsp;quesadillas z&nbsp;kuchni Los Gorditos Breakfast na placu Wolnica. Na poranne spotkania, szkolenia, warsztaty i&nbsp;śniadania w&nbsp;biurze. Do zamówienia możemy dodać kawę i&nbsp;soki.</p>
+      </div>
+      <div class="catering-cta">
+        <a href="mailto:losgorditos.pl@gmail.com" class="btn btn-primary" data-catering-enquiry>Zapytaj o&nbsp;catering</a>
+        <a href="/catering/#dania" class="btn btn-outline">Zobacz, co przygotowujemy</a>
+      </div>
+    </div>
+  </section>
+
 <div class="divider"></div>
 
   <!-- CONTACT -->
@@ -557,6 +595,8 @@
     </div>
   </div>
   <script src="../js/cookie-consent.js" defer></script>
+  <script src="../js/catering-enquiry.js" defer></script>
+  <script src="../js/menu-analytics.js" defer></script>
 
 <script>
   (() => {

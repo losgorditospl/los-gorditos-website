@@ -3,10 +3,9 @@
 
 # Old Wix pages
 /home                         /                        301
-/nasza-oferta                 /menu/                   301
+/nasza-oferta                 /#menu                   301
 /nasza-restauracja            /#about                  301
 /kontakt                      /#contact                301
-/catering                     /#catering               301
 /us%C5%82uga-dostawy          /#delivery               301
 /usługa-dostawy               /#delivery               301
 /polityka-prywatno%C5%9Bci    /polityka-cookies.html   301
@@ -32,5 +31,6 @@
 # Old English section (forced lines must come first)
 /en                           /en.html                 301!
 /breakfast/en                 /breakfast/en.html       301!
+/catering/en                  /catering/en.html        301!
 /en/                          /en.html                 301
 /en/*                         /en.html                 301
